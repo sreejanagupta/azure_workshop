@@ -1,1 +1,1 @@
-# azure_workshop
+# AzureWorkshop
